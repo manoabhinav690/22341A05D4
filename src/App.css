@@ -1,0 +1,27 @@
+.container{
+  display:flex;
+  flex-direction:column;
+  justify-content:center; 
+  align-items:center;     
+  height:100vh;           
+  text-align:center;
+}
+
+.input-group{
+  margin: 10px 0;
+}
+
+button{
+  margin: 10px 0;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.error{
+  color: red;
+  margin-top: 10px;
+}
+
+.result{
+  margin-top: 10px;
+}
